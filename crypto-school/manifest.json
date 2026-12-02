@@ -1,0 +1,38 @@
+{
+  "name": "AETRIX CRYPTO SCHOOL",
+  "short_name": "Crypto School",
+  "description": "Learn crypto the legal way \u2014 live market board, 16 lessons, playbooks, paper trading and the scam shield.",
+  "id": "./?app=crypto-school",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-crypto-school-icon-192.png?v=1795842243&format=png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-crypto-school-icon-512.png?v=1795842243&format=png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-crypto-school-maskable-512.png?v=1795842243&format=png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

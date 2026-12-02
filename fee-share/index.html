@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AETRIX FEE SHARE</title><meta name="description" content="Build your own fee-share program on the Aetrix Terminal — plus the Jupiter Comet qualification desk.">
+<meta name="theme-color" content="#050505"><link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-fee-share-icon-192.png?v=1795842244&format=png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Fee Share">
+<link rel="stylesheet" href="./styles.css"></head>
+<body>
+<header class="top"><div class="top-in"><img src="./icons/icon.svg" alt=""><div><div class="nm">AETRIX FEE SHARE</div><div class="tg">Aetrix World LLC · PWA edition</div></div><button class="install" id="installbtn">Install</button></div></header>
+<main class="wrap">
+<section class="hero"><h1>AETRIX FEE SHARE</h1><p>Build your own fee-share program on the Aetrix Terminal — plus the Jupiter Comet qualification desk.</p><span class="price">Free</span></section>
+<div class="honest"><b>Honest scope:</b> No seed phrases, ever. Wallet signing is always your tap. Comet's fee-share percentage is not published by Jupiter — this app never invents one; check your own dashboard.</div>
+<nav class="tabs" id="tabs"></nav><div id="panel"></div>
+<section class="block" id="installhelp" style="display:none"><h2>Install this app</h2>
+<p class="note"><b>Android (Chrome):</b> tap <b>Install</b> above, or open the browser menu and choose <b>Install app</b>.</p>
+<p class="note"><b>iPhone (Safari):</b> tap the <b>Share</b> button, then <b>Add to Home Screen</b>, then <b>Add</b>.</p>
+<p class="note"><b>Desktop:</b> use the install icon in the address bar, or the browser menu → <b>Install</b>.</p></section>
+<footer class="foot">Wear it. Share it. Live it.<br><a href="https://aetrixworld.myshopify.com">Shop Aetrix World</a> · <a href="https://linktr.ee/multiburr27">Linktree</a> · <a href="../">All Aetrix Apps</a><br>© Aetrix World LLC. This PWA edition keeps its data on your device.</footer>
+</main>
+<script>window.APP_DATA = {"slug": "fee-share", "name": "AETRIX FEE SHARE", "short": "Fee Share", "symbol": "F", "tagline": "Build your own fee-share program on the Aetrix Terminal — plus the Jupiter Comet qualification desk.", "price": "Free", "honest": "No seed phrases, ever. Wallet signing is always your tap. Comet's fee-share percentage is not published by Jupiter — this app never invents one; check your own dashboard.", "stats": [["Base fee", "50 bps (0.5%)"], ["Default split", "30 / 20 / 50"], ["Signing", "Always yours"]], "panels": [{"id": "comet", "label": "Comet Desk", "blocks": [{"type": "checklist", "id": "comet", "title": "Jupiter Comet qualification", "items": ["At least 0.1 SOL in the bot wallet", "At least 1 completed trade", "Read your real fee-share % in your own Jupiter dashboard — never trust a copied number"], "note": null}]}, {"id": "builder", "label": "Builder", "blocks": [{"type": "feecalc", "id": "feecalc", "title": "Program builder + payout calculator"}]}, {"id": "terms", "label": "Terms", "blocks": [{"type": "cards", "id": "terms", "title": "Terms preview", "items": [["Disclosed fees", "Terms", "The 0.5% fee is shown upfront, before anyone swaps."], ["No hidden wallets", "Terms", "One creator wallet, disclosed. No side wallets."], ["No promises", "Terms", "Fee share is a share of fees — never a promise of profit."]], "note": null}, {"type": "checklist", "id": "wiring", "title": "Terminal wiring checklist", "items": ["Jupiter Referral Program connected", "Referral token accounts created per token", "Fee verified on a small test swap", "Collection address published before promotion"], "note": null}]}]};</script>
+<script src="./app.js"></script>
+</body></html>

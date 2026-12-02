@@ -1,0 +1,38 @@
+{
+  "name": "AETRIX GYM",
+  "short_name": "Gym",
+  "description": "Train the Aetrix way \u2014 today's session, six programs, set-by-set logging, streaks and PRs.",
+  "id": "./?app=gym",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-gym-icon-192.png?v=1795842241&format=png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-gym-icon-512.png?v=1795842241&format=png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-gym-maskable-512.png?v=1795842241&format=png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

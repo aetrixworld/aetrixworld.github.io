@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AETRIX WORKFORCE</title><meta name="description" content="Crew command deck for Aetrix World — today board, roster, tasks, shifts and the team board.">
+<meta name="theme-color" content="#050505"><link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-workforce-icon-192.png?v=1795842241&format=png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Workforce">
+<link rel="stylesheet" href="./styles.css"></head>
+<body>
+<header class="top"><div class="top-in"><img src="./icons/icon.svg" alt=""><div><div class="nm">AETRIX WORKFORCE</div><div class="tg">Aetrix World LLC · PWA edition</div></div><button class="install" id="installbtn">Install</button></div></header>
+<main class="wrap">
+<section class="hero"><h1>AETRIX WORKFORCE</h1><p>Crew command deck for Aetrix World — today board, roster, tasks, shifts and the team board.</p><span class="price">Free</span></section>
+<div class="honest"><b>Honest scope:</b> PWA edition: the board lives on this device. Shared crew sync belongs to the full Space edition.</div>
+<nav class="tabs" id="tabs"></nav><div id="panel"></div>
+<section class="block" id="installhelp" style="display:none"><h2>Install this app</h2>
+<p class="note"><b>Android (Chrome):</b> tap <b>Install</b> above, or open the browser menu and choose <b>Install app</b>.</p>
+<p class="note"><b>iPhone (Safari):</b> tap the <b>Share</b> button, then <b>Add to Home Screen</b>, then <b>Add</b>.</p>
+<p class="note"><b>Desktop:</b> use the install icon in the address bar, or the browser menu → <b>Install</b>.</p></section>
+<footer class="foot">Wear it. Share it. Live it.<br><a href="https://aetrixworld.myshopify.com">Shop Aetrix World</a> · <a href="https://linktr.ee/multiburr27">Linktree</a> · <a href="../">All Aetrix Apps</a><br>© Aetrix World LLC. This PWA edition keeps its data on your device.</footer>
+</main>
+<script>window.APP_DATA = {"slug": "workforce", "name": "AETRIX WORKFORCE", "short": "Workforce", "symbol": "W", "tagline": "Crew command deck for Aetrix World — today board, roster, tasks, shifts and the team board.", "price": "Free", "honest": "PWA edition: the board lives on this device. Shared crew sync belongs to the full Space edition.", "stats": [["Board", "Today"], ["Owner", "Keison — Founder"], ["Mode", "On-device"]], "panels": [{"id": "today", "label": "Today", "blocks": [{"type": "stats", "id": "stats", "title": "At a glance", "items": [["Focus", "Today board"], ["Sync", "This device"], ["Team", "Roster below"]]}, {"type": "records", "id": "tasks", "title": "Today board — tasks", "fields": ["Task", "Owner", "Status"], "seed": [], "note": "Add the day's work and move it forward."}]}, {"id": "roster", "label": "Roster", "blocks": [{"type": "records", "id": "roster", "title": "Team roster", "fields": ["Name", "Role", "Status"], "seed": [["Keison", "Founder / Owner", "Active"]], "note": null}]}, {"id": "shifts", "label": "Shifts", "blocks": [{"type": "records", "id": "shifts", "title": "Shift board", "fields": ["Person", "Shift", "Time"], "seed": [], "note": null}]}, {"id": "board", "label": "Team Board", "blocks": [{"type": "records", "id": "posts", "title": "Team announcements", "fields": ["Title", "Message"], "seed": [], "note": null}]}]};</script>
+<script src="./app.js"></script>
+</body></html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AETRIX SHIELD</title><meta name="description" content="Your cyber control room — link scanner, password forge, protected assets and the lockdown list.">
+<meta name="theme-color" content="#050505"><link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-shield-icon-192.png?v=1795842246&format=png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Shield">
+<link rel="stylesheet" href="./styles.css"></head>
+<body>
+<header class="top"><div class="top-in"><img src="./icons/icon.svg" alt=""><div><div class="nm">AETRIX SHIELD</div><div class="tg">Aetrix World LLC · PWA edition</div></div><button class="install" id="installbtn">Install</button></div></header>
+<main class="wrap">
+<section class="hero"><h1>AETRIX SHIELD</h1><p>Your cyber control room — link scanner, password forge, protected assets and the lockdown list.</p><span class="price">Free</span></section>
+<div class="honest"><b>Honest scope:</b> Passwords are generated and tested on-device and are never sent or stored. The scanner pattern-checks links locally; it is a first filter, not a guarantee.</div>
+<nav class="tabs" id="tabs"></nav><div id="panel"></div>
+<section class="block" id="installhelp" style="display:none"><h2>Install this app</h2>
+<p class="note"><b>Android (Chrome):</b> tap <b>Install</b> above, or open the browser menu and choose <b>Install app</b>.</p>
+<p class="note"><b>iPhone (Safari):</b> tap the <b>Share</b> button, then <b>Add to Home Screen</b>, then <b>Add</b>.</p>
+<p class="note"><b>Desktop:</b> use the install icon in the address bar, or the browser menu → <b>Install</b>.</p></section>
+<footer class="foot">Wear it. Share it. Live it.<br><a href="https://aetrixworld.myshopify.com">Shop Aetrix World</a> · <a href="https://linktr.ee/multiburr27">Linktree</a> · <a href="../">All Aetrix Apps</a><br>© Aetrix World LLC. This PWA edition keeps its data on your device.</footer>
+</main>
+<script>window.APP_DATA = {"slug": "shield", "name": "AETRIX SHIELD", "short": "Shield", "symbol": "S", "tagline": "Your cyber control room — link scanner, password forge, protected assets and the lockdown list.", "price": "Free", "honest": "Passwords are generated and tested on-device and are never sent or stored. The scanner pattern-checks links locally; it is a first filter, not a guarantee.", "stats": [["Scanner", "On-device"], ["Passwords", "Never stored"], ["Checklist", "The Lockdown"]], "panels": [{"id": "scanner", "label": "Scanner", "blocks": [{"type": "securitytools", "id": "security", "title": "Link scanner + password forge"}]}, {"id": "assets", "label": "Assets", "blocks": [{"type": "records", "id": "assets", "title": "Protected assets register", "fields": ["Asset", "Type", "2FA (on/off)"], "seed": [], "note": null}]}, {"id": "lockdown", "label": "Lockdown", "blocks": [{"type": "checklist", "id": "lockdown", "title": "The Lockdown — starter list", "items": ["Turn on 2FA for the shop accounts", "Turn on 2FA for email", "Verify payout details match the LLC", "Review who has staff access", "Store seed phrases offline only", "Save authenticator backup codes safely", "Update phone and laptop software", "Run every strange link through the scanner first"], "note": null}]}]};</script>
+<script src="./app.js"></script>
+</body></html>

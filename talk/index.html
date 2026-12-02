@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AETRIX TALK</title><meta name="description" content="Second-number style messaging and calling inside the app, with voicemail and simple plans.">
+<meta name="theme-color" content="#050505"><link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-talk-icon-192.png?v=1795842241&format=png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Talk">
+<link rel="stylesheet" href="./styles.css"></head>
+<body>
+<header class="top"><div class="top-in"><img src="./icons/icon.svg" alt=""><div><div class="nm">AETRIX TALK</div><div class="tg">Aetrix World LLC · PWA edition</div></div><button class="install" id="installbtn">Install</button></div></header>
+<main class="wrap">
+<section class="hero"><h1>AETRIX TALK</h1><p>Second-number style messaging and calling inside the app, with voicemail and simple plans.</p><span class="price">Free · Plus $4.99/mo · Premium $9.99/mo</span></section>
+<div class="honest"><b>Honest scope:</b> In-app only over Wi-Fi/data. This is not a carrier SIM number and must not be used for carrier 2FA. Real carrier SMS needs a paid telecom provider and is not enabled.</div>
+<nav class="tabs" id="tabs"></nav><div id="panel"></div>
+<section class="block" id="installhelp" style="display:none"><h2>Install this app</h2>
+<p class="note"><b>Android (Chrome):</b> tap <b>Install</b> above, or open the browser menu and choose <b>Install app</b>.</p>
+<p class="note"><b>iPhone (Safari):</b> tap the <b>Share</b> button, then <b>Add to Home Screen</b>, then <b>Add</b>.</p>
+<p class="note"><b>Desktop:</b> use the install icon in the address bar, or the browser menu → <b>Install</b>.</p></section>
+<footer class="foot">Wear it. Share it. Live it.<br><a href="https://aetrixworld.myshopify.com">Shop Aetrix World</a> · <a href="https://linktr.ee/multiburr27">Linktree</a> · <a href="../">All Aetrix Apps</a><br>© Aetrix World LLC. This PWA edition keeps its data on your device.</footer>
+</main>
+<script>window.APP_DATA = {"slug": "talk", "name": "AETRIX TALK", "short": "Talk", "symbol": "T", "tagline": "Second-number style messaging and calling inside the app, with voicemail and simple plans.", "price": "Free · Plus $4.99/mo · Premium $9.99/mo", "honest": "In-app only over Wi-Fi/data. This is not a carrier SIM number and must not be used for carrier 2FA. Real carrier SMS needs a paid telecom provider and is not enabled.", "stats": [["Lines", "In-app"], ["Calls", "Wi-Fi/data"], ["Voicemail", "In-app"]], "panels": [{"id": "messages", "label": "Messages", "blocks": [{"type": "records", "id": "threads", "title": "Conversations", "fields": ["Contact", "Message"], "seed": [], "note": "Messages in this PWA edition stay on this device."}]}, {"id": "calls", "label": "Calls", "blocks": [{"type": "records", "id": "calls", "title": "Call log", "fields": ["Contact", "Direction", "Length"], "seed": [], "note": "Log and rehearse calls here; live calling connects in the full service."}]}, {"id": "voicemail", "label": "Voicemail", "blocks": [{"type": "records", "id": "vm", "title": "Voicemail box", "fields": ["From", "Note"], "seed": [], "note": null}]}, {"id": "plans", "label": "Plans", "blocks": [{"type": "plans", "id": "plan", "title": "Talk plans", "items": [["Free", "$0", "In-app number, messaging and voicemail basics."], ["Talk Plus", "$4.99/mo", "More in-app lines and voicemail room."], ["Talk Premium", "$9.99/mo", "The full in-app Talk setup."]], "note": "Plan selection is stored on this device; billing starts only when payment processing is connected."}]}]};</script>
+<script src="./app.js"></script>
+</body></html>

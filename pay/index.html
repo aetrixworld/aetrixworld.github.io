@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AETRIX PAY</title><meta name="description" content="OnePay-style money home for Aetrix World — balance, card, 5% cash back at the shop, savings buckets.">
+<meta name="theme-color" content="#050505"><link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-pay-icon-192.png?v=1795842244&format=png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Pay">
+<link rel="stylesheet" href="./styles.css"></head>
+<body>
+<header class="top"><div class="top-in"><img src="./icons/icon.svg" alt=""><div><div class="nm">AETRIX PAY</div><div class="tg">Aetrix World LLC · PWA edition</div></div><button class="install" id="installbtn">Install</button></div></header>
+<main class="wrap">
+<section class="hero"><h1>AETRIX PAY</h1><p>OnePay-style money home for Aetrix World — balance, card, 5% cash back at the shop, savings buckets.</p><span class="price">Free</span></section>
+<div class="honest"><b>Honest scope:</b> Preview mode: AETRIX PAY holds no real money in this edition. Real banking turns on only when a licensed sponsor-bank / banking-as-a-service partner connects. Balances here are your own on-device entries.</div>
+<nav class="tabs" id="tabs"></nav><div id="panel"></div>
+<section class="block" id="installhelp" style="display:none"><h2>Install this app</h2>
+<p class="note"><b>Android (Chrome):</b> tap <b>Install</b> above, or open the browser menu and choose <b>Install app</b>.</p>
+<p class="note"><b>iPhone (Safari):</b> tap the <b>Share</b> button, then <b>Add to Home Screen</b>, then <b>Add</b>.</p>
+<p class="note"><b>Desktop:</b> use the install icon in the address bar, or the browser menu → <b>Install</b>.</p></section>
+<footer class="foot">Wear it. Share it. Live it.<br><a href="https://aetrixworld.myshopify.com">Shop Aetrix World</a> · <a href="https://linktr.ee/multiburr27">Linktree</a> · <a href="../">All Aetrix Apps</a><br>© Aetrix World LLC. This PWA edition keeps its data on your device.</footer>
+</main>
+<script>window.APP_DATA = {"slug": "pay", "name": "AETRIX PAY", "short": "Pay", "symbol": "$", "tagline": "OnePay-style money home for Aetrix World — balance, card, 5% cash back at the shop, savings buckets.", "price": "Free", "honest": "Preview mode: AETRIX PAY holds no real money in this edition. Real banking turns on only when a licensed sponsor-bank / banking-as-a-service partner connects. Balances here are your own on-device entries.", "stats": [["Cash back", "5% at Aetrix World"], ["Card", "Freeze anytime"], ["Banking", "Partner pending"]], "panels": [{"id": "home", "label": "Home", "blocks": [{"type": "paywallet", "id": "wallet", "title": "Your Aetrix money"}]}, {"id": "bank", "label": "Bank", "blocks": [{"type": "form", "id": "partner", "title": "Banking integration record", "fields": ["Partner (e.g. BaaS provider)", "Status"], "note": "Tracks the sponsor-bank hookup: partner, KYC/AML and live rails. Nothing here moves real money.", "save_label": "Save"}, {"type": "cards", "id": "bankcards", "title": "How real banking connects", "items": [["Sponsor bank", "Step", "A licensed bank holds the accounts."], ["BaaS partner", "Step", "The API layer between the app and the bank."], ["KYC/AML", "Step", "Identity checks before any account opens."], ["Live rails", "Step", "Cards and transfers switch on last."]], "note": null}]}]};</script>
+<script src="./app.js"></script>
+</body></html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AETRIX RIDE</title><meta name="description" content="Rider and driver sides of Aetrix Ride — drivers keep 80% of fares, riders ride on the Club ladder.">
+<meta name="theme-color" content="#050505"><link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://cdn.shopify.com/s/files/1/1023/8633/6029/files/pwa-ride-icon-192.png?v=1795842243&format=png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Ride">
+<link rel="stylesheet" href="./styles.css"></head>
+<body>
+<header class="top"><div class="top-in"><img src="./icons/icon.svg" alt=""><div><div class="nm">AETRIX RIDE</div><div class="tg">Aetrix World LLC · PWA edition</div></div><button class="install" id="installbtn">Install</button></div></header>
+<main class="wrap">
+<section class="hero"><h1>AETRIX RIDE</h1><p>Rider and driver sides of Aetrix Ride — drivers keep 80% of fares, riders ride on the Club ladder.</p><span class="price">Free · Ride Pass from $4.99/mo</span></section>
+<div class="honest"><b>Honest scope:</b> PWA edition: requests, trips and earnings are kept on this device. No live driver network or GPS dispatch is claimed.</div>
+<nav class="tabs" id="tabs"></nav><div id="panel"></div>
+<section class="block" id="installhelp" style="display:none"><h2>Install this app</h2>
+<p class="note"><b>Android (Chrome):</b> tap <b>Install</b> above, or open the browser menu and choose <b>Install app</b>.</p>
+<p class="note"><b>iPhone (Safari):</b> tap the <b>Share</b> button, then <b>Add to Home Screen</b>, then <b>Add</b>.</p>
+<p class="note"><b>Desktop:</b> use the install icon in the address bar, or the browser menu → <b>Install</b>.</p></section>
+<footer class="foot">Wear it. Share it. Live it.<br><a href="https://aetrixworld.myshopify.com">Shop Aetrix World</a> · <a href="https://linktr.ee/multiburr27">Linktree</a> · <a href="../">All Aetrix Apps</a><br>© Aetrix World LLC. This PWA edition keeps its data on your device.</footer>
+</main>
+<script>window.APP_DATA = {"slug": "ride", "name": "AETRIX RIDE", "short": "Ride", "symbol": "R", "tagline": "Rider and driver sides of Aetrix Ride — drivers keep 80% of fares, riders ride on the Club ladder.", "price": "Free · Ride Pass from $4.99/mo", "honest": "PWA edition: requests, trips and earnings are kept on this device. No live driver network or GPS dispatch is claimed.", "stats": [["Driver share", "80% of fares"], ["Rider side", "Requests"], ["Driver side", "Earnings"]], "panels": [{"id": "ride", "label": "Ride", "blocks": [{"type": "records", "id": "trips", "title": "Ride requests", "fields": ["Pickup", "Drop-off", "Miles"], "seed": [], "note": "Save a request here; live matching arrives with the driver network."}]}, {"id": "drive", "label": "Drive", "blocks": [{"type": "form", "id": "earn", "title": "Trip earnings (driver keeps 80%)", "fields": ["Trip", "Fare amount ($)"], "note": "Add a fare and the app shows the 80% driver share in your log below.", "save_label": "Save"}, {"type": "records", "id": "earnings", "title": "Earnings log", "fields": ["Trip", "Driver share"], "seed": [], "note": null}]}, {"id": "pass", "label": "Ride Pass", "blocks": [{"type": "plans", "id": "pass", "title": "Ride Pass — the Club ladder", "items": [["Free", "$0", "Standard rides."], ["Supporter", "$4.99/mo", "Club Supporter tier."], ["Insider", "$9.99/mo", "10% off rides + Club Insider perks."], ["Empire", "$24.99/mo", "20% off rides + Club Empire perks."]], "note": "Selection stored on this device; billing starts when payment processing connects."}]}]};</script>
+<script src="./app.js"></script>
+</body></html>
