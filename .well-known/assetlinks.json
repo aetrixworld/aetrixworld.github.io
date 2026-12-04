@@ -1,0 +1,194 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.workforce",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.talk",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.gym",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.music",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.ride",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.eats",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.pulse",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.cryptoschool",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.feeshare",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.crowncards",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.pay",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.command",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.shield",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.stream",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.link",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetrixworld.ai",
+      "sha256_cert_fingerprints": [
+        "27:12:F1:B4:DB:4A:4C:C9:91:4D:8C:7D:30:85:D1:9B:08:13:8A:A9:63:12:99:EF:E3:9B:F2:08:F8:35:B5:3E"
+      ]
+    }
+  }
+]
